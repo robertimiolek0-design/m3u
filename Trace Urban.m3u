@@ -1,0 +1,87 @@
+#EXTM3U
+#EXTINF:-1,trace_tropical 320
+https://d2ktlibtvvj8vp.cloudfront.net/trace_tropical/1/prog_index.m3u8
+#EXTINF:-1,trace_africa 320
+https://d2ktlibtvvj8vp.cloudfront.net/trace_africa/1/prog_index.m3u8
+#EXTINF:-1,trace_toca 320
+https://d2ktlibtvvj8vp.cloudfront.net/trace_toca/1/prog_index.m3u8
+#EXTINF:-1,trace_naija 320
+https://d2ktlibtvvj8vp.cloudfront.net/trace_naija/1/prog_index.m3u8
+#EXTINF:-1,trace_mziki 320
+http://d2ktlibtvvj8vp.cloudfront.net/trace_mizki/1/prog_index.m3u8﻿﻿
+#EXTINF:-1,trace_kitoko 320
+https://d2ktlibtvvj8vp.cloudfront.net/trace_kitoko/1/prog_index.m3u8
+#EXTINF:-1,trace_tropical 424
+https://d2ktlibtvvj8vp.cloudfront.net/trace_tropical/2/prog_index.m3u8
+#EXTINF:-1,trace_africa 424
+https://d2ktlibtvvj8vp.cloudfront.net/trace_africa/2/prog_index.m3u8
+#EXTINF:-1,trace_toca 424
+https://d2ktlibtvvj8vp.cloudfront.net/trace_toca/2/prog_index.m3u8
+#EXTINF:-1,trace_naija 424
+https://d2ktlibtvvj8vp.cloudfront.net/trace_naija/2/prog_index.m3u8
+#EXTINF:-1,trace_mziki 424
+http://d2ktlibtvvj8vp.cloudfront.net/trace_mizki/2/prog_index.m3u8﻿﻿
+#EXTINF:-1,trace_kitoko 424
+https://d2ktlibtvvj8vp.cloudfront.net/trace_kitoko/2/prog_index.m3u8
+#EXTINF:-1,trace_tropical 640
+https://d2ktlibtvvj8vp.cloudfront.net/trace_tropical/3/prog_index.m3u8
+#EXTINF:-1,trace_africa 640
+https://d2ktlibtvvj8vp.cloudfront.net/trace_africa/3/prog_index.m3u8
+#EXTINF:-1,trace_toca 640
+https://d2ktlibtvvj8vp.cloudfront.net/trace_toca/3/prog_index.m3u8
+#EXTINF:-1,trace_naija 640
+https://d2ktlibtvvj8vp.cloudfront.net/trace_naija/3/prog_index.m3u8
+#EXTINF:-1,trace_mziki 640
+http://d2ktlibtvvj8vp.cloudfront.net/trace_mizki/3/prog_index.m3u8﻿﻿
+#EXTINF:-1,trace_kitoko 640
+https://d2ktlibtvvj8vp.cloudfront.net/trace_kitoko/3/prog_index.m3u8
+#EXTINF:-1,trace_tropical 848 
+https://d2ktlibtvvj8vp.cloudfront.net/trace_tropical/4/prog_index.m3u8
+#EXTINF:-1,trace_africa 848
+https://d2ktlibtvvj8vp.cloudfront.net/trace_africa/4/prog_index.m3u8
+#EXTINF:-1,trace_toca 848
+https://d2ktlibtvvj8vp.cloudfront.net/trace_toca/4/prog_index.m3u8
+#EXTINF:-1,trace_naija 848
+https://d2ktlibtvvj8vp.cloudfront.net/trace_naija/4/prog_index.m3u8
+#EXTINF:-1,trace_mziki 848
+http://d2ktlibtvvj8vp.cloudfront.net/trace_mizki/4/prog_index.m3u8﻿﻿
+#EXTINF:-1,trace_kitoko 848
+https://d2ktlibtvvj8vp.cloudfront.net/trace_kitoko/4/prog_index.m3u8
+#EXTINF:-1,trace_tropical 960
+https://d2ktlibtvvj8vp.cloudfront.net/trace_tropical/5/prog_index.m3u8
+#EXTINF:-1,trace_africa 960
+https://d2ktlibtvvj8vp.cloudfront.net/trace_africa/5/prog_index.m3u8
+#EXTINF:-1,trace_toca 960
+https://d2ktlibtvvj8vp.cloudfront.net/trace_toca/5/prog_index.m3u8
+#EXTINF:-1,trace_naija 960
+https://d2ktlibtvvj8vp.cloudfront.net/trace_naija/5/prog_index.m3u8
+#EXTINF:-1,trace_mziki 960
+http://d2ktlibtvvj8vp.cloudfront.net/trace_mizki/5/prog_index.m3u8﻿﻿
+#EXTINF:-1,trace_kitoko 960
+https://d2ktlibtvvj8vp.cloudfront.net/trace_kitoko/5/prog_index.m3u8
+#EXTINF:-1,trace_gospel 320
+https://d2ktlibtvvj8vp.cloudfront.net/trace_gospel/1/prog_index.m3u8
+#EXTINF:-1,trace_gospel 424
+https://d2ktlibtvvj8vp.cloudfront.net/trace_gospel/2/prog_index.m3u8
+#EXTINF:-1,trace_gospel 640
+https://d2ktlibtvvj8vp.cloudfront.net/trace_gospel/3/prog_index.m3u8
+#EXTINF:-1,trace_gospel 848
+https://d2ktlibtvvj8vp.cloudfront.net/trace_gospel/4/prog_index.m3u8
+#EXTINF:-1,trace_gospel 960
+https://d2ktlibtvvj8vp.cloudfront.net/trace_gospel/5/prog_index.m3u8
+#EXTINF:-1,trace_gospel 1024
+https://d2ktlibtvvj8vp.cloudfront.net/trace_gospel/6/prog_index.m3u8
+#EXTINF:-1,trace_prime 320
+https://d2ktlibtvvj8vp.cloudfront.net/trace_prime/1/prog_index.m3u8
+#EXTINF:-1,trace_prime 424
+https://d2ktlibtvvj8vp.cloudfront.net/trace_prime/2/prog_index.m3u8
+#EXTINF:-1,trace_prime 640
+https://d2ktlibtvvj8vp.cloudfront.net/trace_prime/3/prog_index.m3u8
+#EXTINF:-1,trace_prime 848
+https://d2ktlibtvvj8vp.cloudfront.net/trace_prime/4/prog_index.m3u8
+#EXTINF:-1,trace_prime 960
+https://d2ktlibtvvj8vp.cloudfront.net/trace_prime/5/prog_index.m3u8
+#EXTINF:-1,trace_prime 1024
+https://d2ktlibtvvj8vp.cloudfront.net/trace_prime/6/prog_index.m3u8
+#EXTINF:-1,Trace Mziki 960
+http://d2ktlibtvvj8vp.cloudfront.net/trace_mizki/5/prog_index.m3u8

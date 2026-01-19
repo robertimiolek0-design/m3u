@@ -1,0 +1,408 @@
+﻿#EXTM3U
+#EXTINF:0 ,  Radio TV Euer Radio 
+http://s2.euer.tv/erdehq.webm?1507114629598
+#EXTINF:0 ,Music Box UA
+http://212.26.132.86/hls/mb_ua_2500.m3u8
+#EXTINF:-1,1Music Channel Hungary
+http://stream.1music.hu/stream/1music.m3u8
+#EXTINF:-1,Cannali Music TV
+http://live.streams.ovh:1935/cannali/cannali/playlist.m3u8
+#EXTINF:-1,Music Choice Play
+http://edge.music-choice-play-chaina1.top.comcast.net/PlayMetadataInserter/play/chunklist.m3u8
+#EXTINF:-1,Music Top (ARG)
+http://live-edge01.telecentro.net.ar:1935/live/msctphd-720/playlist.m3u8
+#EXTINF:-1,PBN Music
+http://live.wmncdn.net/pbnmusic/b437d1e185b4c95b08b9c830a9d97cff.sdp/playlist.m3u8
+#EXTINF:-1,Q Music (NL)
+https://dpp-qmusicnl-live.akamaized.net/streamx/QmusicNL_720p.m3u8
+#EXTINF:-1,Hit Music Channel
+http://1mstream.digicable.hu/hitmusic/hitmusic.m3u8
+#EXTINF:-1,Russian Music Box
+http://serv25.vintera.tv:8081/test/rusmusbox/playlist.m3u8
+#EXTINF:-1,TVS Music
+http://91.148.117.134:1935/radios/radiosweb.stream/playlist.m3u8
+#EXTINF:-1,California Music Channel TV
+http://cmctv.ios.internapcdn.net:80/cmctv_vitalstream_com/live_1/CMC-TV/CCURstream0.m3u8
+#EXTINF:-1,Country Music Channel TV USA
+http://cmctv.ios.internapcdn.net/cmctv_vitalstream_com/live_1/CMCUSA/CCURstream0.m3u8
+#EXTINF:-1,Deluxe Music TV
+http://streaming-02.mivitec.net/live/smil:test.smil/chunklist_w1073861416_b879931_slDE.m3u8
+#EXTINF:-1,Music Box GE
+http://94.43.239.178:8080/CHANNEL470/BITRATE0/playlist.m3u8
+#EXTINF:-1,Muz TV (AZ)
+http://85.132.78.6:1935/live/muztv.stream/index.m3u8
+#EXTINF:-1,Retro Music TV
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1,Quiero Musica TV (ARG)
+mms://200.42.92.6:1755/qmusica
+#EXTINF:-1,Retro Music TV
+http://stream.mediawork.cz/retrotv/retrotvHQ2/playlist.m3u8
+#EXTINF:-1,Opoja TV
+http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8
+#EXTINF:-1,Юмор TV
+http://live-musicbox.cdnvideo.ru/musicbox2/humortv.sdp/playlist.m3u8
+#EXTINF:-1,Fun Radio
+http://funlive.vedge.infomaniak.com/livecast/funlive/playlist.m3u8
+#EXTINF:-1,NG Radio TV
+http://live.streams.ovh:1935/NGradio/NGradio/playlist.m3u8
+#EXTINF:-1,MK Music (BR)
+http://45.43.208.98:1935/tvmonteiro/tvmonteiro/live.m3u8
+#EXTINF:-1,Hit Music Channel
+http://1mstream.digicable.hu/hitmusic/hitmusic.m3u8
+#EXTINF:-1,OTV Music
+http://api.tv.ipnet.ua/api/v1/manifest/1293297500.m3u8?codec=mpeg4
+#EXTINF:-1,OTV Music
+http://212.26.146.148/hls/otv.m3u8
+#EXTINF:-1,Юмор TV
+http://live-musicbox.cdnvideo.ru/musicbox2/humortv.sdp/playlist.m3u8
+#EXTINF:-1,Первый Музыкальный BY
+http://rtmp.one.by:1200
+#EXTINF:-1,Первый Музыкальный BY [4K]
+http://rtmp.one.by:1400
+#EXTINF:-1,Первый Музыкальный BY [FHD]
+http://rtmp.one.by:1300
+#EXTINF:-1,Первый Музыкальный RU BY
+http://rtmp.one.by:2200
+#EXTINF:-1,Первый Музыкальный RU BY [FHD]
+http://rtmp.one.by:2300
+#EXTINF:-1,Vision TV Musica (720p)
+http://v8.ciclano.io:1935/visionmusica/_definst_/visionmusica/playlist.m3u8
+#EXTINF:0 type="stream" , Retro
+rtmp://stream.mediawork.cz/retrotv/retrotvHQ1
+#EXTINF:0 type="stream" , MC Play
+http://edge.music-choice-play-chaina1.top.comcast.net/PlayMetadataInserter/play/chunklist.m3u8
+#EXTINF:0 ,Heart TV (720p)
+http://ooyalahd2-f.akamaihd.net/i/globalradio02_delivery@156522/master.m3u8
+#EXTINF:-1,1HD Music TV
+http://cdn-01.bonus-tv.ru:8080/1HDmusic/tracks-v1a1/index.m3u8
+#EXTINF:-1,1HD Music TV (SD)
+http://cdn-01.bonus-tv.ru:8080/1HDmusic/tracks-v3a1/index.m3u8
+#EXTINF:-1,1HD Music TV [FHD]
+http://cdn-01.bonus-tv.ru:8080/1HDmusic/tracks-v2a1/index.m3u8
+#EXTINF:-1,Music Box Gold
+http://live-musicbox.cdnvideo.ru/musicbox2/mboxtv.sdp/playlist.m3u8
+#EXTINF:-1,Music Box UA
+http://212.26.132.86/hls/mb_ua_2500.m3u8
+#EXTINF:-1,OTV Music
+http://api.tv.ipnet.ua/api/v1/manifest/1293297500.m3u8?codec=mpeg4
+#EXTINF:-1,OTV Music
+http://212.26.146.148/hls/otv.m3u8
+#EXTINF:0 ,Radio 105 TV
+rtmp://fms.105.net:1935/live/105Test1
+#EXTINF:0 ,Virgin
+rtmp://fms.105.net:1935/live/virgin2
+#EXTINF:0 ,XITE (720p)
+http://highvolume03.streampartner.nl:1935/vleugels_hd4/livestream/playlist.m3u8
+#EXTINF:0 ,Melody Channel
+rtmp://186.155.200.118:1935/live/MelodyChannel
+#EXTINF:0 ,NRJ Hits TV (720p)
+http://5.196.138.6:1935/live/nrjbelgique/chunklist_w475134729.m3u8
+#EXTINF:0 type="favorites" , CMC TV
+http://cmctv.ios.internapcdn.net:80/cmctv_vitalstream_com/live_1/CMC-TV/CCURstream.m3u8
+#EXTINF:0 type="favorites" , Chau TV (LAT) (720p)
+https://video.chaula.tv/hls/live/high/playlist_high.m3u8
+#EXTINF:0 type="favorites" , Cool HD BR
+http://ar.solumedia.com.ar:1935/cool/hd/playlist.m3u8
+#EXTINF:0 type="favorites" , HitMusic
+http://1mstream.digicable.hu/hitmusic/hitmusic.m3u8
+#EXTINF:0 type="favorites" , M2O Music
+http://m2otv-lh.akamaihd.net/i/m2oTv_1@186074/index_600_av-b.m3u8?sd=10&rebase=on
+#EXTINF:0 type="favorites" channelId="136" , MUZ TV (AZ)
+http://85.132.78.6:1935/live/muztv.stream/index.m3u8
+#EXTINF:0 type="favorites" channelId="27" , Music Box (Slovakia)
+http://213.81.153.221:8080/nasa
+#EXTINF:0 type="favorites" , Radio Taormina TV
+http://flash5.streaming.xdevel.com:80/taorminatv/taorminatv/playlist.m3u8
+#EXTINF:0 type="favorites" , Standby TV
+http://176.31.226.78:1935/standbytvlive/stream1.sdp/playlist.m3u8
+#EXTINF:0 type="favorites" , Telemusica
+rtmp://186.155.200.118:1935/live/telemusica
+#EXTINF:0 type="favorites" , Xite (NL) (720p)
+http://highvolume03.streampartner.nl:1935/vleugels_hd5/livestream/index.m3u8
+#EXTINF:0 ,MuzZone
+http://live.muzzone.cdnvideo.ru/muzzone/muzzone.sdp/playlist.m3u8
+#EXTINF:0 ,  Music Choice
+http://edge.music-choice-play-chaina1.top.comcast.net/PlayMetadataInserter/play/chunklist.m3u8
+#EXTINF:0 ,  Radio CONTACT (720p)
+http://contact-lh.akamaihd.net/i/CONTACT_1@321283/master.m3u8
+#EXTINF:0 ,  Ocko
+http://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/master.m3u8
+#EXTINF:0 ,  Ocko gold
+http://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/master.m3u8
+#EXTINF:0 ,  Ocko express
+http://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_expres.stream.1.smil/master.m3u8
+#EXTINF:-1,Power TV HD (ARG)
+http://wowza.telpin.com.ar:1935/live-powerTV/power.stream/playlist.m3u8
+#EXTINF:-1,POWER HD
+http://livetv.powerapp.com.tr/powertv/powerhd.smil/chunklist_b2650000_sltur.m3u8
+#EXTINF:-1,POWER TURK HD
+http://livetv.powerapp.com.tr/powerturktv/powerturkhd.smil/chunklist_b2650000_sltur.m3u8
+#EXTINF:-1,BBlack TV Africa
+http://ec.playmedia.fr/beblack/africa/playlist.m3u8
+#EXTINF:-1,BBlack TV Caribbean
+http://ec.playmedia.fr/beblack/caribbean/playlist.m3u8
+#EXTINF:-1,BBlack TV Classik
+http://ec.playmedia.fr/beblack/classik/playlist.m3u8
+#EXTINF:-1,FM Italia TV
+http://flash8.streaming.xdevel.com/fmitalia/fmitalia/playlist.m3u8
+#EXTINF:-1,Kiss TV (Rom)
+http://fms-https1.mediadirect.ro/live3/_definst_/kiss.smil/chunklist_b1600000.m3u8
+#EXTINF:-1,OTTO FM TV
+http://217.182.192.240:8080/hls/ottofmtv/index.m3u8
+#EXTINF:-1,Rock TV (ROM)
+http://fms-https1.mediadirect.ro/live3/_definst_/rocktv/playlist.m3u8
+#EXTINF:-1,Sonus FM TV HD
+http://www.sonus.fm:1935/public/stream_720p/playlist.m3u8
+#EXTINF:-1,HIT TV (ESP)
+http://kissfm-cires21-video.secure.footprint.net/hittv/bitrate_1.m3u8
+#EXTINF:-1,Sonus FM TV (DE)
+http://www.sonus.fm:1935/public/stream_240p/playlist.m3u8
+#EXTINF:-1,NR1 TV ASK
+http://nr1hls.radyotvonline.com/nr1tv/nr1asktv/playlist.m3u8
+#EXTINF:-1,NR1 TV DAMAR
+http://nr1hls.radyotvonline.com/nr1tv/nr1damartv/playlist.m3u8
+#EXTINF:-1,NR1 TV DANCE
+http://nr1hls.radyotvonline.com/nr1tv/nr1dancetv/playlist.m3u8
+#EXTINF:-1,NR1 TV HD
+http://nr1hls.radyotvonline.com/nr1tv/nr1tv/playlist.m3u8
+#EXTINF:-1,Alfa TV (BG)
+http://alfa.bg:1935/live/live/playlist.m3u8
+#EXTINF:-1,NRJ TV
+http://energytv.vedge.infomaniak.com/livecast/energytv/playlist.m3u8
+#EXTINF:-1,NRG.91 TV
+http://tv.nrg91.gr:1935/onweb/live/playlist.m3u8
+#EXTINF:-1,Melody Channel TV
+http://186.155.200.118:1935/live/MelodyChannel/playlist.m3u8
+#EXTINF:-1,Ibiza Global TV
+http://server10.streaming-pro.com:1937/live/ibgtvlive/playlist.m3u8
+#EXTINF:-1,KRAL ARABESK TV [HD]
+http://0ajuu84p.rocketcdn.com/kraltv_720/chunklist.m3u8
+#EXTINF:-1,KRAL PERFORMANS TV [HD]
+http://0ajuu84p.rocketcdn.com/kraldijital-konsertv_720/chunklist.m3u8
+#EXTINF:-1,KRAL POP AKUSTIK TV [HD]
+http://0ajuu84p.rocketcdn.com/kraldijital-akustiktv_720/chunklist.m3u8
+#EXTINF:-1,KRAL POP KONSER TV [HD]
+http://0ajuu84p.rocketcdn.com/kraldijital-popkonsertv_720/chunklist.m3u8
+#EXTINF:-1,KRAL TV HD
+http://0ajuu84p.rocketcdn.com/kralpop_720/chunklist.m3u8
+#EXTINF:-1,KRAL WORLD TV [HD]
+http://stmpo0wa.rocketcdn.com/kralworldtv_720/chunklist.m3u8
+#EXTINF:-1,Klipkar TV
+http://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/stream01/3000/prog_index.m3u8
+#EXTINF:-1,Kayhan TV
+http://playout395.livestreamingcdn.com:1935/live/Stream1/playlist.m3u8
+#EXTINF:-1,Klik TV
+http://92.62.234.224/klik.m3u#.m3u8
+#EXTINF:-1,Kool London TV
+http://w10.streamgb.com:1935/kool/kool/playlist.m3u8
+#EXTINF:-1,DREAM TV
+http://live.netd.com.tr/S2/HLS_LIVE/dreamtv/1000/prog_index.m3u8
+#EXTINF:-1,DREAM TV TURK
+http://live.netd.com.tr/S1/HLS_LIVE/dreamturktv/1000/prog_index.m3u8
+#EXTINF:-1,Ocko Expres
+http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
+#EXTINF:-1,Ocko Star
+http://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
+#EXTINF:0 ,  Vibee TV (720p)
+http://cdn-live-egress.rbmtv.com/rightbrainmedia-live-109/mp4%3aradioutv_all/rightbrainmedia-live-109/radioutv1/chunks.m3u8
+#EXTINF:0 ,  Planeta HD (720p)
+http://84.43.207.130/planetahd/planetahd.m3u8
+#EXTINF:0 , Country Network
+http://dcunilive2-lh.akamaihd.net/i/dclive_1@390829/master.m3u8
+#EXTINF:0 ,  Radio Italia Vision
+http://livetr.teleromagna.it/lifestyle/live/playlist.m3u8
+#EXTINF:0 ,  Radio Number One TV  
+http://wma02.fluidstream.net/RN1TV/livestream/playlist.m3u8
+#EXTINF:0 ,  Music TOP (720p)
+http://live-edge01.telecentro.net.ar/live/msctphd-720/playlist.m3u8
+#EXTINF:-1,Radio Capital
+http://capital_tv-lh.akamaihd.net/i/CapitalTv_1@183098/index_5_av-p.m3u8
+#EXTINF:-1,Radio Contact Vision
+http://contact-lh.akamaihd.net/i/CONTACT_1@321283/index_1200_av-p.m3u8
+#EXTINF:-1,M2O TV
+http://m2otv-lh.akamaihd.net/i/m2oTv_1@186074/index_600_av-p.m3u8
+#EXTINF:-1,MONTECARLO MUSIC
+rtmp://fms.105.net/live/rmc1
+#EXTINF:-1,Televitrola
+rtmp://186.155.200.118:1935/live/Televitrola
+#EXTINF:-1,1Music Channel Hungary
+http://stream.1music.hu/stream/1music.m3u8
+#EXTINF:-1 ,Desi Channel
+http://live.wmncdn.net/desichannel/7e2dd0aed46b70a5c77f4affdb702e4b.sdp/playlist.m3u8
+#EXTINF:-1 ,Monte Carlo TV
+http://fms.105.net:1935/live/rmc1/playlist.m3u8
+#EXTINF:-1 ,RomaTV
+http://185.46.161.3/hls/sd.m3u8
+#EXTINF:-1 ,TRT Musik
+http://trtcanlitv-lh.akamaihd.net/i/TRTMUZIK_1@181845/master.m3u8
+#EXTINF:-1,Latvijas Radio 1
+http://5a44e5b800a41.streamlock.net:1935/liveVLR1/mp4:LR1/playlist.m3u8
+#EXTINF:-1,Latvijas Radio 2
+http://5a44e5b800a41.streamlock.net:1935/live/mp4:lr2h/playlist.m3u8
+#EXTINF:-1,Latvijas Radio 4
+http://5a44e5b800a41.streamlock.net:1935/live/mp4:lr4h/playlist.m3u8
+#EXTINF:-1,Omroep Brabant Radio
+http://d3slqp9xhts6qb.cloudfront.net/omroepbrabantVisualRadio/index.m3u8
+#EXTINF:-1,Polskie Radio 24 (WEB)
+http://stream85.polskieradio.pl/sat/streamb.stream/playlist.m3u8
+#EXTINF:-1,Zeta TV
+http://rtl-radio-stream-thron.akamaized.net/live-video/video3/video3/chunklist_b2296000.m3u8
+#EXTINF:-1,RTL 102.5 TV
+http://rtl-radio-stream-thron.akamaized.net/live-video/video1/video1/chunklist_b2296000.m3u8
+#EXTINF:-1,Radio 350 (WEB)
+http://stream.radio350.nl/hls/radio350.m3u8
+#EXTINF:-1,Radio 3i
+http://radio3ilivetv.vedge.infomaniak.com/livecast/radio3ilivetv/playlist.m3u8
+#EXTINF:-1,Radio 51 TV
+http://wms.shared.streamshow.it:80/canale51/canale51/playlist.m3u8
+#EXTINF:-1,Radio 538 (Webcam)
+https://talparadiohls-i.akamaihd.net/hls/live/624107/VR-Radio538-1/Radio538Stream-Q5.m3u8
+#EXTINF:-1,Radio Baltkom [LAT] (Веб-камера)
+http://live.mixnews.lv/live/mp4:baltkom/playlist.m3u8
+#EXTINF:-1,Radio Banda B
+http://wsecast.com.br:1935/tvbandab/_definst_/tvbandab/playlist.m3u8
+#EXTINF:-1,Radio Beverwijk
+http://84.22.97.59:80/beverwijk/studio/playlist.m3u8
+#EXTINF:-1,Radio Bruno TV
+http://37.48.83.35/radiobrunotv/radiobrunotv/playlist.m3u8
+#EXTINF:-1,Радио Астана [KZ] (Веб-камера)
+http://radio.kaztrk.kz/astvideo/astanafm/index.m3u8
+#EXTINF:-1,Latvijas Radio 3 Klasika
+http://5a44e5b800a41.streamlock.net:1935/liveVLR3/mp4:Klasika/playlist.m3u8
+#EXTINF:-1,Radio Caliente
+http://live.medcom.com.pa/live/calienteradio.stream_live/playlist.m3u8
+#EXTINF:-1,Radio Capital TV
+http://capital_tv-lh.akamaihd.net/i/CapitalTv_1@183098/index_5_av-p.m3u8
+#EXTINF:-1,Radio Catve FM (WEB)
+http://wowza4.catve.com.br:1935/radiocamera/livestream/playlist.m3u8
+#EXTINF:-1,Radio Contact TV
+http://contact-lh.akamaihd.net/i/CONTACT_1@321283/index_1800_av-p.m3u8
+#EXTINF:-1,Radio Continu
+http://84.22.97.59:80/radiocontinu/live/playlist.m3u8
+#EXTINF:-1,Radio Czworka (Pol)
+http://stream85.polskieradio.pl/sat/streama.stream/playlist.m3u8
+#EXTINF:-1,Radio Freccia HD
+http://rtl-radio-stream-thron.akamaized.net/live-video/video2/video2/chunklist_b2296000.m3u8
+#EXTINF:-1,Radio Iglesias TV
+http://wms.shared.streamshow.it/visualradio/mp4:visualradio/playlist.m3u8
+#EXTINF:-1,Radio Italia TV
+http://radioitaliatv-lh.akamaihd.net/i/radioitaliatv_1@329645/index_720x480_av-p.m3u8
+#EXTINF:-1,Radio Italia Vision
+http://livetr.teleromagna.it/lifestyle/live/playlist.m3u8
+#EXTINF:-1,Radio Javan TV [FHD]
+http://198.98.181.244/live/smil:rjtv.smil/chunklist_b2892000.m3u8
+#EXTINF:-1,Virgin Radio TV (IT)
+http://tv.105.net:1935/live/virgin2/index.m3u8
+#EXTINF:-1,Радио Мир [BY] (Веб-камера)
+http://178.172.172.252/radiomir/studio.m3u8
+#EXTINF:-1,Radionorba TV
+http://flash2.xdevel.com/norbatv/smil:norbatv.smil/chunklist_b864000_slita.m3u8
+#EXTINF:-1,Red Bull TV HD
+http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+#EXTINF:-1,Radio M-1 (LIT) WEB
+http://m-1.data.lt/m-1/smil:m-1.smil/chunklist_b1000000.m3u8
+#EXTINF:-1,Radio MNM
+http://live-w.lwc.vrtcdn.be/groupa/live/bac277a1-306d-44a0-8e2e-e5b9c07fa270/live.isml/live-audio_track_0_dut=128000-video=3000000.m3u8
+#EXTINF:-1,Radio Mix FM [LAT] (Веб-камера)
+http://live.mixnews.lv/live/mp4:mixfm/playlist.m3u8
+#EXTINF:-1,Radio Number One TV
+http://wma02.fluidstream.net/RN1TV/livestream/playlist.m3u8
+#EXTINF:-1,Radio Onda Madrid
+http://telemadridhls-live.hls.adaptive.level3.net/telemadrid/tvradio/bitrate_1.m3u8
+#EXTINF:-1,Radio Pilatus [FHD]
+http://rp_tv.vedge.infomaniak.com/livecast/rp_tv_1/playlist.m3u8
+#EXTINF:-1,Radio RTL (Lux)
+http://live-edge04.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/chunklist_b4168000_slltz.m3u8
+#EXTINF:-1,Radio SWH [LAT]
+http://stream.ls.lv/swh_swh/smil:swh_swh.smil/playlist.m3u8
+#EXTINF:-1,Radio SWH+ [LAT] (Веб-камера)
+http://stream.ls.lv/swhplus/smil:swhplus.smil/playlist.m3u8
+#EXTINF:-1,Radio Sanborja TV
+http://5949aa132c8fb.streamlock.net:1935/iptvsanborja/livesanborjatv/playlist.m3u8
+#EXTINF:-1,Radio Slam!
+http://hls.slam.nl/streaming/hls/SLAM!/med_1500000/playlist.m3u8
+#EXTINF:-1,Radio TV Vida [FHD]
+http://188.165.135.22:1935/radiovida/livestream/playlist.m3u8
+#EXTINF:-1,Radio TeleBoston
+http://162.244.81.145:3333/live//telebostonrtb/playlist.m3u8
+#EXTINF:-1,Radio Tivu Azzurra
+http://188.165.224.142:1935/radiotivuazzurralive/radiotivuazzurralive/playlist.m3u8
+#EXTINF:-1,Radio U TV
+http://cdn-live-egress.rbmtv.com/rightbrainmedia-live-109/mp4:radioutv_all/rightbrainmedia-live-109/radioutv1/playlist.m3u8
+#EXTINF:-1,Radio Unserding
+http://srunserding-lh.akamaihd.net/i/visualradio_ud@197013/index_1662_av-b.m3u8
+#EXTINF:-1,Radio Urban TV
+http://ar.solumedia.com.ar:1935/2/myStream/playlist.m3u8
+#EXTINF:-1,Radio Van (ARM)
+http://stream.radiovan.fm/stream/index.m3u8
+#EXTINF:-1,Radio Veronica
+http://talparadiohls-i.akamaihd.net/hls/live/585615/VR-Veronica-1/Q5.m3u8
+#EXTINF:-1,Radio Weser TV
+https://5857499ee635b.streamlock.net/radiowesertv-live/_definst_/mp4:livestreamTV/playlist.m3u8
+#EXTINF:-1,Radio ZOL
+http://ss6.domint.net:1948/zol_str/vzol/playlist.m3u8
+#EXTINF:-1,Simply Radio TV
+http://flash7.streaming.xdevel.com:80/simplytv/simplytv/playlist.m3u8
+#EXTINF:-1,Radio 105 Network TV (IT)
+http://tv.105.net:1935/live/105Test2/playlist.m3u8
+#EXTINF:-1,Radio 3AW (Австралия)
+http://melb3awvid-lh.akamaihd.net/i/melbournevid_1@109381/index_150_av-p.m3u8
+#EXTINF:-1,Radio 538 (NL)
+http://talparadiohls-i.akamaihd.net/hls/live/624107/VR-Radio538-1/Radio538Stream-Q2.m3u8
+#EXTINF:-1,Radio Capital TV (IT)
+http://capital_tv-lh.akamaihd.net/i/CapitalTv_1@183098/index_2_av-b.m3u8
+#EXTINF:-1,Radio JK FM (BR)
+http://rtmp.cdn.upx.net.br/7cdd_2/myStream.sdp/playlist.m3u8
+#EXTINF:-1,Radio Monte Carlo TV (IT)
+http://tv.105.net:1935/live/rmc2/playlist.m3u8
+#EXTINF:-1,Radio Onda Madrid (ESP)
+http://telemadridhls-live.hls.adaptive.level3.net/telemadrid/tvradio/bitrate_2.m3u8
+#EXTINF:-1,Radio Pilatus
+http://rp_tv.vedge.infomaniak.com/livecast/rp_tv_3/playlist.m3u8
+#EXTINF:-1,Radio Radicale TV (IT)
+http://video-4.radioradicale.it:1935/diretta/padtv1/playlist.m3u8
+#EXTINF:-1,Radio Slam! (NL)
+http://hls.slam.nl/streaming/hls/SLAM!/lower_500000/playlist.m3u8
+#EXTINF:-1,Radio Veronica (NL)
+http://talparadiohls-i.akamaihd.net/hls/live/585615/VR-Veronica-1/Q2.m3u8
+#EXTINF:-1,Tele Radio Sciacca (IT)
+http://streamtv.level7.it:1935/teleradiosciacca-tv/teleradiosciacca-tv/teleradiosciacca-tv/playlist.m3u8
+#EXTINF:-1,Russian Music Box
+http://serv25.vintera.tv:8081/test/rusmusbox/playlist.m3u8
+#EXTINF:-1,Russian Music Box
+http://live-musicbox.cdnvideo.ru/musicbox2/musicbox.sdp/playlist.m3u8
+#EXTINF:-1,ТНТ Music
+http://cdn-01.bonus-tv.ru:8080/tntmusic/tracks-v1a1/index.m3u8
+#EXTINF:0 , Wacken 2017 VOD Skyline (50 min.) 
+http://streaming-magenta-music-360.akamaized.net/vod/WOA2017_Skyline/hd/6000/index.m3u8
+#EXTINF:0 , Wacken 2017 VOD  Ross The Boss (50 min.)
+http://streaming-magenta-music-360.akamaized.net/vod/WOA2017_RossTheBoss/hd/6000/index.m3u8
+#EXTINF:0 , Wacken 2017 VOD  Grave Digger (60 min.) 
+http://streaming-magenta-music-360.akamaized.net/vod/WOA2017_Gravedigger/hd/6000/index.m3u8
+#EXTINF:0 , Wacken 2017 VOD  Sonata Arctica (60 min.) 
+http://streaming-magenta-music-360.akamaized.net/vod/WOA2017_SonataArctica/hd/6000/index.m3u8
+#EXTINF:0 , Wacken 2017 VOD  Max & Iggor Cavalera (72 min.) 
+http://streaming-magenta-music-360.akamaized.net/vod/WOA2017_Cavalera/hd/6000/index.m3u8
+#EXTINF:0 , Wacken 2017 VOD  Avantasia (123 min.)
+http://streaming-magenta-music-360.akamaized.net/vod/WOA2017_Avantasia/hd/6000/index.m3u8
+#EXTINF:0 , Wacken 2017 VOD  Europe (60 min.) 
+http://streaming-magenta-music-360.akamaized.net/vod/WOA2017_Europe/hd/6000/index.m3u8
+#EXTINF:0 , DJ Panduro Yearmix2009 (360p) 39 Min  
+http://ia601308.us.archive.org/12/items/DJPanduroVideoYearmix2009/DJ%20Panduro%20-%20Video%20Yearmix%202009.mp4
+#EXTINF:0 , DJ Panduro Yearmix2010 (300p) 
+http://ia601305.us.archive.org/3/items/DJPanduroVideoYearmix2010/DJ%20Panduro%20-%20Video%20Yearmix%202010.mp4
+#EXTINF:0 , DJ Panduro Yearmix2011 (720p)
+http://ia601306.us.archive.org/7/items/DJPanduroDJCoolVideoYearmix2011/DJ%20Panduro%20%26%20DJ%20Cool%20-%20Video%20Yearmix%202011%20%28HD%20720%29.mp4
+#EXTINF:0 , DJ Panduro Yearmix2012 
+http://ia801305.us.archive.org/21/items/DJPanduroVideoYearmix2012/DJ%20Panduro%20-%20Video%20Yearmix%202012.mp4
+#EXTINF:0 , DJ Panduro Yearmix2013 (720p) 
+http://ia801409.us.archive.org/35/items/DJPanduroVideoYearmix2013/DJ%20Panduro%20-%20Video%20Yearmix%202013.mp4
+#EXTINF:0 , DJ Panduro Yearmix2014 (720p)
+http://ia800501.us.archive.org/34/items/DJPanduroVideoYearmix2014/DJ%20Panduro%20-%20Video%20Yearmix%202014%20%28HD%29.mp4
+#EXTINF:0 , DJ Panduro Yearmix2014 
+http://ia600505.us.archive.org/5/items/DJPanduroVideoYearmix2015/DJ%20Panduro%20-%20Video%20Yearmix%202015.mp4
+#EXTINF:0 , DJ Panduro The 80s Videomix (480p) 20 min
+http://ia801307.us.archive.org/35/items/DJPanduroThe80sVideomixVolume1/DJ%20Panduro%20-%20The%2080%27s%20Videomix%20%28Volume%201%29.mp4:
+#EXTINF:0 , DJ Panduro The 80s Videomix (480p) 20 min
+http://ia801305.us.archive.org/30/items/DJPanduroThe90sEurodanceVideomix/DJ%20Panduro%20-%20The%2090%27s%20Eurodance%20Videomix.mp4:
+
